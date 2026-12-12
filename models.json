@@ -1,0 +1,33 @@
+[
+  {
+    "name": "granite4-3b",
+    "file": "~/models/zoo-v2/models/granite-4.0-3b-q4km.gguf",
+    "ctx": 16384,
+    "kv": "q8_0",
+    "mtp": null
+  },
+  {
+    "name": "lfm3-1.7b-qad",
+    "file": "~/models/new-zoo/LFM3-1.7B-QAD-Q4_0.gguf",
+    "ctx": 16384,
+    "kv": "q8_0",
+    "mtp": null
+  },
+  {
+    "name": "gemma4-e4b-qat",
+    "file": "~/models/gemma-4-E4B-it-qat-UD-Q4_K_XL.gguf",
+    "ctx": 16384,
+    "kv": "q4_0",
+    "mtp": {"type": "draft", "draft_file": "~/models/mtp-gemma-4-E4B-it.gguf"}
+  },
+  {
+    "name": "ornith-9b-iq3m",
+    "file": "~/models/Ornith-1.0-9B-MTP-IQ3_M.gguf",
+    "ctx": 12288,
+    "kv": "q4_0",
+    "mtp": {"type": "embedded"},
+    "extra_args": ["-b", "64", "-ub", "64"],
+    "chat_template_kwargs": {"enable_thinking": false},
+    "restart_between_prompts": true
+  }
+]
