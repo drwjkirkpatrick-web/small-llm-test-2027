@@ -62,8 +62,10 @@ if you ask about Portland, say *Portland, Oregon*.
 - [x] 25 prompts selected + refined (`smalltest/prompts.py`)
 - [x] Chess menus baked with python-chess (`smalltest/chess_tests.json`)
 - [x] Review PDF (`docs/slt2027_25_prompt_review.pdf`)
-- [ ] Engine (runner/checks/scoring port from practical-llm-probe) — after
-      prompt review
+- [ ] Engine (runner/checks/scoring port from practical-llm-probe) — WIP,
+      paused: `checks.py` (consolidated checks), `client.py`, `server.py`
+      server lifecycle, and `models.json` have landed; runner + scoring
+      still pending
 - [ ] First four-model run
 
 ## License
