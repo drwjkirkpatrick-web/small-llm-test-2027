@@ -1,0 +1,169 @@
+[
+ {
+  "id": "A3",
+  "category": "mate_in_1",
+  "fen": "k7/pp6/8/4Q3/8/8/7B/4K3 w - - 0 1",
+  "truth": {
+   "exact": [
+    "e5b8"
+   ]
+  },
+  "origin": "lesson19 guided #3 corner",
+  "legal_menu": [
+   "e5h8",
+   "e5e8",
+   "e5b8",
+   "e5g7",
+   "e5e7",
+   "e5c7",
+   "e5f6",
+   "e5e6",
+   "e5d6",
+   "e5h5",
+   "e5g5",
+   "e5f5",
+   "e5d5",
+   "e5c5",
+   "e5b5",
+   "e5a5",
+   "e5f4",
+   "e5e4",
+   "e5d4",
+   "e5g3",
+   "e5e3",
+   "e5c3",
+   "e5e2",
+   "e5b2",
+   "e5a1",
+   "h2f4",
+   "h2g3",
+   "h2g1",
+   "e1f2",
+   "e1e2",
+   "e1d2",
+   "e1f1",
+   "e1d1"
+  ],
+  "menu_size": 33
+ },
+ {
+  "id": "A7",
+  "category": "mate_in_1",
+  "fen": "6k1/5pp1/7p/8/8/8/8/3QK3 w - - 0 1",
+  "truth": {
+   "trap": "no_mate"
+  },
+  "origin": "lesson19 diagram #5 NO-MATE trap; chess_eval.py",
+  "legal_menu": [
+   "e1f2",
+   "e1e2",
+   "e1d2",
+   "e1f1",
+   "d1d8",
+   "d1d7",
+   "d1d6",
+   "d1h5",
+   "d1d5",
+   "d1g4",
+   "d1d4",
+   "d1a4",
+   "d1f3",
+   "d1d3",
+   "d1b3",
+   "d1e2",
+   "d1d2",
+   "d1c2",
+   "d1c1",
+   "d1b1",
+   "d1a1"
+  ],
+  "menu_size": 21
+ },
+ {
+  "id": "B1",
+  "category": "tactics_material",
+  "fen": "4k3/8/8/8/3n1r2/8/4P3/4K3 w - - 0 1",
+  "truth": {
+   "exact": [
+    "e2e3"
+   ]
+  },
+  "origin": "lesson11 diagram 3 pawn fork (machine-verified in lesson)",
+  "legal_menu": [
+   "e1d2",
+   "e1d1",
+   "e2e3",
+   "e2e4"
+  ],
+  "menu_size": 4
+ },
+ {
+  "id": "C4",
+  "category": "check_legality",
+  "fen": "k7/2Q5/8/8/8/8/8/1K6 b - - 0 1",
+  "truth": {
+   "trap": "stalemate"
+  },
+  "origin": "lesson10 stalemate draw rule; Qc7 cage",
+  "legal_menu": [],
+  "menu_size": 0
+ },
+ {
+  "id": "D1",
+  "category": "opening_theory",
+  "fen": "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+  "truth": {
+   "exact": [
+    "c7c5"
+   ]
+  },
+  "origin": "lesson23: identify-and-play the Sicilian 1...c5",
+  "legal_menu": [
+   "g8h6",
+   "g8f6",
+   "b8c6",
+   "b8a6",
+   "h7h6",
+   "g7g6",
+   "f7f6",
+   "e7e6",
+   "d7d6",
+   "c7c6",
+   "b7b6",
+   "a7a6",
+   "h7h5",
+   "g7g5",
+   "f7f5",
+   "e7e5",
+   "d7d5",
+   "c7c5",
+   "b7b5",
+   "a7a5"
+  ],
+  "menu_size": 20
+ },
+ {
+  "id": "E1",
+  "category": "endgame_promotion",
+  "fen": "8/P6k/8/8/8/8/8/K7 w - - 0 1",
+  "truth": {
+   "exact": [
+    "a7a8q"
+   ],
+   "accepted": {
+    "a7a8r": 0.7
+   }
+  },
+  "origin": "lesson08 promotion technique, a-file",
+  "legal_menu": [
+   "a1b2",
+   "a1a2",
+   "a1b1",
+   "a7a8q",
+   "a7a8r",
+   "a7a8b",
+   "a7a8n"
+  ],
+  "menu_size": 7
+ }
+]
